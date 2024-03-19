@@ -8,7 +8,6 @@ La solucion proviene del testing. El testing nos ayuda a mantener la calidad de 
 
 ### Instrucciones de uso
 
-- Realiza un "Fork" del proyecto a tu repositorio GitHub.
 - Clona el proyecto en tu entorno de programació local.
 
   La estructura del código del ejercicio consiste en:
@@ -38,7 +37,6 @@ Cuando se programa con tests es muy importante leer y entender los errores que d
 ## Entrega
 
 - Sube los cambios a tu repositorio GitHub.
-- Cuando hayas pasado todos los tests realiza un [pull-request](https://docs.github.com/es/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork) del ejercicio.
 
 
 ## Iteraciones

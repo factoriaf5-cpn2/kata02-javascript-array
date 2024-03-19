@@ -1,6 +1,8 @@
 /* Encuentra el máximo */
 
-export function maxOfTwoNumbers(numero1,numero2){}
+export function maxOfTwoNumbers(numero1,numero2){
+    return Math.max(numero1,numero2)
+}
 export function findLongestWord(array){}
 export function sumArray(array){}
 export function averageNumbers(array){}
