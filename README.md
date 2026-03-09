@@ -1,43 +1,93 @@
-## Ejercicio con Testing
+# Katas JavaScript — Arrays con Testing
 
-### Por qué testing?
+## Por qué testing?
 
-Cuando comienzas a programar una aplicación web, todo es bastante fácil de probar de forma manual. Pero las aplicaciones web crecen en tamaño y complejidad de forma gradual, lo cual convierte el testing manual en un proceso difícil y costoso.
+Cuando comienzas a programar una aplicación web, todo es bastante fácil de probar de forma manual. Pero las aplicaciones crecen en tamaño y complejidad de forma gradual, lo cual convierte el testing manual en un proceso difícil y costoso.
 
-La solucion proviene del testing. El testing nos ayuda a mantener la calidad de la aplicación a la vez que ahorramos el tiempo de las pruebas manuales.
+El testing automatizado nos ayuda a mantener la calidad del código a la vez que evitamos repetir las mismas comprobaciones manuales una y otra vez.
 
-### Instrucciones de uso
+## Cómo empezar
 
-- Clona el proyecto en tu entorno de programació local.
+### 1. Fork del repositorio
 
-  La estructura del código del ejercicio consiste en:
+Para empezar haz un **fork** de este repositorio en tu cuenta de GitHub..
 
-  ```
-  proyecto/
-  ├── __tests__/
-  │   └── funcArray.test.js
-  ├── src/
-  |   └── funcArray.js
-  ├── package.json
+### 2. Clona tu fork en local
 
-  ```
+Una vez hecho el fork, clona **tu copia** (no el repositorio original) en tu máquina:
 
-**Ejecución de los tests**
+```
+git clone <URL de tu fork>
+```
 
-Para correr los tests de Jest ejecuta el comando  `pnpm test` en el terminal.
+### Estructura del proyecto
 
-**Pasar los tests**
+```
+proyecto/
+├── tests/
+│   └── funcArray.test.js
+├── src/
+│   └── funcArray.js
+└── package.json
+```
 
-Modifica el fichero `funcArray.js` del directorio `src` siguiendo las instrucciones que se ofrecen en este mismo documento. Poco a poco se deben pasar todos los tests.
+## Ejecutar los tests
 
-No se trata de pasar todos los tests a la vez. Hay que leer detenidamente lo que se pide en cada iteración, resolviendo los errores de uno en uno.
+Para correr los tests ejecuta el siguiente comando en el terminal:
 
-Cuando se programa con tests es muy importante leer y entender los errores que devuelve cada test, es la manera de saber qué hay que codificar.
+```
+npm test
+```
+
+El proyecto utiliza el test runner nativo de Node.js. No necesitas instalar ninguna librería adicional de testing.
+
+## Cómo trabajar con los tests
+
+Modifica el fichero `funcArray.js` del directorio `src` siguiendo las instrucciones de cada iteración de este documento. El objetivo es ir haciendo pasar los tests uno a uno.
+
+**No se trata de pasar todos los tests de golpe.** Lee detenidamente lo que se pide en cada iteración y resuelve los errores de uno en uno.
+
+Cuando programas con tests, leer y entender los mensajes de error es fundamental: son tu guía para saber qué hay que implementar a continuación.
+
+> **Tip:** Fíjate bien en el nombre del test que falla y en el mensaje de error. Te indica qué función debe comportarse de forma diferente y por qué.
 
 ## Entrega
 
-- Sube los cambios a tu repositorio GitHub.
+### Commits atómicos con Conventional Commits
 
+Cada vez que completes una iteración, haz un commit. Sigue las siguientes reglas:
+
+- **Un commit por iteración** (o por cambio significativo). No acumules todos los cambios al final.
+- Usa el formato de **Conventional Commits**:
+
+```
+<tipo>: <descripción breve en imperativo>
+```
+
+Los tipos más habituales en este ejercicio son:
+
+| Tipo | Cuándo usarlo |
+|------|---------------|
+| `feat` | Cuando implementas una nueva función |
+| `fix` | Cuando corriges un error en una función ya existente |
+| `refactor` | Cuando reorganizas el código sin cambiar su comportamiento |
+
+Ejemplos de mensajes válidos:
+- `feat: implement maxOfTwoNumbers`
+- `fix: correct edge case in sumArray`
+- `refactor: simplify findLongestWord logic`
+
+> **Tip:** Un commit atómico recoge un único cambio con sentido propio. Si tienes dificultad para describir el commit en una frase corta, probablemente estás mezclando demasiados cambios.
+
+### Subir los cambios
+
+Cuando hayas terminado de implementar todas las iteraciones, sube tus commits a tu repositorio en GitHub:
+
+```
+git push
+```
+
+Comparte la URL de tu repositorio forkeado para la entrega.
 
 ## Iteraciones
 
@@ -76,7 +126,7 @@ Escribe una función `averageWordLength` que reciba un array de palabras y calcu
 
 Coge el siguiente array, elimina los duplicados y devuelve un nuevo array. Si lo necesitas consulta la función [`indexOf`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf).
 
-Realiza este ejercicio como una fución `uniquifyArray` que reciba un array de palabras como parámetro.
+Realiza este ejercicio como una función `uniquifyArray` que reciba un array de palabras como parámetro.
 
 ### 6. Busca elementos
 
